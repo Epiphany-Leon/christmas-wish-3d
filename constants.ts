@@ -1,0 +1,23 @@
+export const COLORS = {
+  GOLD: 0xd4af37,
+  DEEP_GREEN: 0x013220,
+  CRIMSON: 0xdc143c,
+  WHITE: 0xffffff,
+  WARM_WHITE: 0xfffdd0,
+};
+
+export const CONFIG = {
+  PARTICLE_COUNT: 1500,
+  TREE_HEIGHT: 40,
+  TREE_RADIUS: 15,
+  SCATTER_RADIUS: 50,
+  BLOOM_THRESHOLD: 0.2,
+  BLOOM_STRENGTH: 1.5,
+  BLOOM_RADIUS: 0.5,
+};
+
+export const Z_INDICES = {
+  CANVAS: 0,
+  UI: 10,
+  LOADING: 50,
+};
